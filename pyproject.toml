@@ -1,0 +1,36 @@
+
+[project]
+name = "edte-lineage-service"
+version = "0.1.0"
+description = "Data Lineage and Asset Ingestion Service for EDTE"
+requires-python = ">=3.11"
+dependencies = [ "sqlglot",
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic",
+    "pydantic-settings",
+    "neo4j",
+    "streamlit",]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "ruff",
+    "mypy",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

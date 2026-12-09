@@ -14,7 +14,7 @@ class Settings (BaseSettings):
     )
     neo4j_uri :str = "bolt://localhost:7687"
     neo4j_username :str = "neo4j"
-    neo4j_passowrd :str = "password"
+    neo4j_password :str = "password"
     neo4j_database :str = "neo4j"
 
 # by this point the code knows what configs it needs, where to look for them and what the credentials are to connect to the neo4j DB
